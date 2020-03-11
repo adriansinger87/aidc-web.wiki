@@ -56,7 +56,7 @@ Ganz am Ende des `body` Elements folgen die verwendeten JavaScript Dateien. Die 
 * `moment` - vereinfacht das Verarbeiten von Datums und Zeitobjekten.
 * `paho-mqtt` - stellt den MQTT-Client und Events bereit, damit Daten empfangen und gesendet werden können.
 
-Die letzten beiden Scripte, sind die lokalen Dateien, mit denen wir die eigene Programmlogik realisieren.
+Die letzten beiden Scripte, sind die lokalen Dateien, mit denen wir die [eigene Programmlogik](JS) realisieren.
 
 ```html
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
