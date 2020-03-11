@@ -2,6 +2,7 @@
 
 * [Das Head-Element](#das-head-element)
 * [Der Body](#der-body)
+* [JavaScript einbinden](#javascript-einbinden)
 
 Wem das Gebiet der Web-Entwicklung noch neu ist, dem empfehle ich die Seite [W3Schools](https://www.w3schools.com/). Hier lernt man alles Wichtige über HTML, CSS, JavaScript und weiterführende Web-Technologien.
 
