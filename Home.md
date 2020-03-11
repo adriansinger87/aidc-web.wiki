@@ -5,6 +5,7 @@ Inhalt
 * [Tutorial](#tutorial)
   * [Download](#1-download)
   * [Arbeitsumgebung](#2-arbeitsumgebung)
+  * [HTML vorbereiten](#3-html-vorbereiten)
 
 ## Einführung
 
@@ -38,7 +39,22 @@ Alle Dateien werden hier in aller Kürze erläutert:
 * `LICENSE` - Die Open Source Lizenz des Projekts (MIT)
 * `.gitignore` - Eine Datei zur Angabe von Ordnern oder Dateien, die nicht versioniert werden sollen.
   
+### 3. HTML vorbereiten
 
+Wem das Gebiet der Web-Entwicklung noch neu ist, dem empfehle ich die Seite [W3Schools](https://www.w3schools.com/). Hier lernt man alles Wichtige über HTML, CSS, JavaScript und weiterführende Web-Technologien.
+
+Wie du siehst, ist die `index.html` nicht leer. Es sind bereits einige Bausteine vorgefertigt. Die grundlegendsten Elemente sind `html`, `head` und `body`.
+
+**Das `head` Element** soll als wichtige Informationen noch einen `title` und verschiedene `link` Elemente besitzen, damit die Webseite einen richtigen Namen hat und ein modernes Design nutzen kann.
+```html
+  <title>AIDC-Web</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/MaterialDesign-Webfont/4.9.95/css/materialdesignicons.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+```
+
+Die drei Stylesheets legen fest, wie die Elemente der Seite dargestellt werden sollen. Dabei kommen zwei externe Quellen und die lokale `main.css` für eigene Anpassungen zum Einsatz.
 
 ---
 Hava a nice day! - Adrian
