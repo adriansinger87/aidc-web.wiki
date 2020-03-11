@@ -24,7 +24,7 @@ Lade dir das Projekt auf deinen Arbeitsrechner. Du kannst
 
 ### 2. Arbeitsumgebung
 
-Du brauchst einen Texteditor, um die Dateien in dem Projekt bearbeiten zu können. Ich empfehle [Visual Studio Code](https://code.visualstudio.com/), denn der Editor ist kostenfrei, schnell, übersichtlich und man ist dank zahlloser Erweiterungen für alle zukünftigen Programmieraufgaben bestens ausgerüstet. - Für AIDC-Web ist das allerdings kein Muss. Die weiteren Bilder stammen jedoch aus VSCode.
+Du brauchst einen Texteditor, um die Dateien in dem Projekt bearbeiten zu können. Ich empfehle [Visual Studio Code](https://code.visualstudio.com/), denn der Editor ist kostenfrei, schnell, übersichtlich und man ist dank zahlloser Erweiterungen für alle zukünftigen Programmieraufgaben bestens ausgerüstet. - Für AIDC-Web ist das allerdings kein Muss.
 
 Wenn man sich das Projekt anschaut, dann sieht man folgende Struktur.
 
