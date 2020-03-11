@@ -18,8 +18,20 @@ Lade dir das Projekt auf deinen Arbeitsrechner. Du kannst
 
 Du brauchst einen Texteditor, um die Dateien in dem Projekt bearbeiten zu können. Ich empfehle [Visual Studio Code](https://code.visualstudio.com/), denn der Editor ist kostenfrei, schnell, übersichtlich und man ist dank zahlloser Erweiterungen für alle zukünftigen Programmieraufgaben bestens ausgerüstet. - Für AIDC-Web ist das allerdings kein Muss. Die weiteren Bilder stammen jedoch aus VSCode.
 
-Wenn man sich das Projekt anschaut, dann sieht man folgende Struktur
+Wenn man sich das Projekt anschaut, dann sieht man folgende Struktur.
 
+![tree](https://raw.githubusercontent.com/adriansinger87/aidc-web/release-1-0/assets/img/tree.jpg)
+
+Alle Dateien werden hier in aller Kürze erläutert:
+* `index.html` - stellt denn statischen Inhalt der Webseite dar.
+* `main.js` - stellt die JavaScript-Funktionen zur Verfügung, welche die Programmlogik auszeichnen. 
+* `lib.js` - stellt JavaScript Funktionen bereit, die global in allen anderen JavaScript-Bereichen genutzt werden können.
+* `main.css` - beinhaltet die Cascading Style Sheets, also das Design der Webseite
+* `favicon.png` - Das Logo der Webseite
+* `README.md` - eine Liesmich Datei, die auf GitHub dargestellt wird.
+* `LICENSE` - Die Open Source Lizenz des Projekts (MIT)
+* `.gitignore` - Eine Datei zur Angabe von Ordnern oder Dateien, die nicht versioniert werden sollen.
+  
 
 
 ---
