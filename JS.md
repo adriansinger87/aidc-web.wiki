@@ -15,7 +15,7 @@ $(function () {
 
 ## Binding zwischen JS und HTML mit Vue
 
-Damit man dynamische Inhalte mit Vue.js anzeigen kann, braucht man ein HTML-Element und ein Vue-Objekt. Das angebundene HTML Element muss alles umschließen, worauf das Vue-Objekt Einfluss haben soll. Lege in der `index.html` einfach ein neues `div` Element an und vergib ein `id` Attribut, damit man im JavaScript darauf zugreifen kann.
+Damit man dynamische Inhalte mit Vue.js anzeigen kann, braucht man ein HTML Element und ein Vue Objekt. Das angebundene HTML Element muss alles umschließen, worauf das Vue-Objekt Einfluss haben soll. Lege in der `index.html` einfach ein neues `div` Element an und vergib ein `id` Attribut, damit man im JavaScript darauf zugreifen kann.
 ```html
 <div id="vue-app">
   <table> ... </table>
@@ -29,7 +29,7 @@ function startVue() {
     vue = new Vue({
         el: "#vue-app",
         data: {
-            lastUpdate: null,
+            lastUpdate: new Date(),
             products: null 
         },
         methods: {
@@ -38,5 +38,11 @@ function startVue() {
         }
     });
 }
+```
+
+Jetzt kann man im HTML Baum auf alle Objekte zugreifen, die in dem `vue` Objekt unter `data` existieren und auch Funktionen ausführen, die in `methods` deklariert wurden. Dazu bietet vue.js mehrere Möglichkeiten, die man in der [offiziellen Dokumentation](https://vuejs.org/v2/guide/syntax.html) nachlesen kann. Am einfachsten ist es mit zwei geschweiften Klammern direkt auf die Objekte von data zuzugreifen, zum Beispiel so:
+
+```html
+<div>Last message received: {{ lastUpdate }}</div>
 ```
 
