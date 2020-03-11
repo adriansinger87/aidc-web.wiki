@@ -45,4 +45,26 @@ Zwischen den beiden Leisten soll nun ein dynamisch generierter Inhalt oder einfa
    </table>
 ```
 
-Damit nun die Daten, die per [Mqtt empfangen](MQTT) werden
+Damit nun die Daten, die per [Mqtt empfangen](MQTT) werden, auch in der Tabelle darstellt werden können, muss die Tabelle auf die bekannten Eigenschaften der Datenobjekte angepasst werden. 
+
+## JavaScripte einbinden
+
+Ganz am Ende des `body` Elements folgen die verwendeten JavaScript Dateien. Die ersten fünf stammen aus externen Quellen und haben folgende Aufgaben
+* `jquery` - vereinfacht die Suche und Bearbeitung von Elementen im HTML-Baum.
+* `vue` - dient dem Binden von JavaScript Objekten an HTML Elemente, sodass eine Änderung der Objekte auch automatisch eine Aktualisierung im HTML bewirkt - und umgekehrt. 💥  
+* `materialize` - ist eine Funktionsbibliothek, die für eine moderne und responsive Darstellung sorgt.
+* `moment` - vereinfacht das Verarbeiten von Datums und Zeitobjekten.
+* `paho-mqtt` - stellt den MQTT-Client und Events bereit, damit Daten empfangen und gesendet werden können.
+
+Die letzten beiden Scripte, sind die lokalen Dateien, mit denen wir die eigene Programmlogik realisieren.
+
+```html
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vue"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.24.0/moment.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.0.1/mqttws31.js" type="text/javascript"></script>
+
+  <script src="assets/js/lib.js"></script>
+  <script src="assets/js/main.js"></script>
+```
