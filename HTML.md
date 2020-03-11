@@ -45,3 +45,4 @@ Zwischen den beiden Leisten soll nun ein dynamisch generierter Inhalt oder einfa
    </table>
 ```
 
+Damit nun die Daten, die per [Mqtt empfangen](wiki/mqtt) werden
