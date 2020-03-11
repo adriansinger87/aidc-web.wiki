@@ -39,4 +39,4 @@ Es wird im Beispiel eine Liste von Objekten übertragen, wobei jedes vier Eigens
 * einen Zeitstempel namens `Timestamp`, der als  [Unix Zeit in Millisekunden](https://currentmillis.com/) angegeben ist.
 
 --- 
-Jetzt kann es mit der Bearbeitung des [HTML](wiki/HTML) Baumes weitergehen.
+Jetzt kann es mit der Bearbeitung des [HTML](HTML) Baumes weitergehen.
