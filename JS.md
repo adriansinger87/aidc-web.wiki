@@ -90,8 +90,6 @@ function startMqtt() {
 
 Im Idealfall sollte die Demo jetzt funktionieren, wenn die Daten zum Zeitpunkt der geöffneten Webseite über MQTT verschickt werden und das Binding an das HTML richtig umgesetzt wurde. 
 
-**Ich hoffe es hat Spaß gemacht!** 🤓 
-
 --- 
 
-[◀️  Home](wiki)
+**Ich hoffe es hat Spaß gemacht!** 🤓 
