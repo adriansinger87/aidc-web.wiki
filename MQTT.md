@@ -13,7 +13,7 @@ Wir kommunizieren über einen öffentlichen Broker von [HiveMQ](https://www.hive
 
 ## Das Datenformat
 
-Verschickt wird im Beispiel ein JSON-Format, also `JavaScript Object Notation`. Diese Form der zur Repräsentation von Daten ist weit verbreitet, kompakt und lesbar. 
+Verschickt wird im Beispiel ein JSON-Format, also `JavaScript Object Notation`. Diese Form der zur Repräsentation von Daten ist weit verbreitet, kompakt und gut für Menschen lesbar. 
 
 ```json
 [
