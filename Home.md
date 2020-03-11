@@ -4,7 +4,7 @@
 * [Vorbereitungen](#vorbereitungen)
   * [Download](#1-download)
   * [Arbeitsumgebung](#2-arbeitsumgebung)
-  * [Tutorial](#3-tutorial)
+  * [Tutorial starten](#3-tutorial-starten)
 
 ## Einführung
 
@@ -36,7 +36,7 @@ Alle Dateien werden hier in aller Kürze erläutert:
 * `LICENSE` - Die Open Source Lizenz des Projekts (MIT)
 * `.gitignore` - Eine Datei zur Angabe von Ordnern oder Dateien, die nicht versioniert werden sollen.
 
-## 3. Tutorial
+## 3. Tutorial starten
 
 Das nachfolgende Tutorial soll in wenigen Schritten die Erstellung der Demo-Software zeigen. **Aber Achtung** nicht alle Schritte werden vollständig vorgegeben.
 
