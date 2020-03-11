@@ -46,3 +46,34 @@ Jetzt kann man im HTML Baum auf alle Objekte zugreifen, die in dem `vue` Objekt 
 <div>Last message received: {{ lastUpdate }}</div>
 ```
 
+## MQTT starten
+
+```js
+function startMqtt() {
+    // create client instance
+    client = new Paho.MQTT.Client("broker.hivemq.com", 8000, "aidc-web-" + getRandomInt(9999));
+
+    // set callback handlers
+    client.onConnectionLost = function() {
+        showErrorToast('Mqtt connection lost');
+    };
+    client.onMessageArrived = function(message) {
+        var data = JSON.parse(message.payloadString);
+        console.log(data);
+        vue.products = data;
+        vue.lastUpdate = new Date(); 
+    };
+       
+    // connect the client
+    client.connect({
+        cleanSession: true,
+        onSuccess: function () {
+            client.subscribe("m40/aidc/products");
+            showSuccessToast( 'Mqtt connected');
+        },
+        onFailure: function () {
+            showErrorToast('Mqtt connection failed');
+        }
+    });
+}
+```
