@@ -68,7 +68,6 @@ function startMqtt() {
     };
     client.onMessageArrived = function(message) {
         var data = JSON.parse(message.payloadString);
-        console.log(data);
         vue.products = data;
         vue.lastUpdate = new Date(); 
     };
@@ -86,3 +85,5 @@ function startMqtt() {
     });
 }
 ```
+
+Das Event `onMessageArrived` wird für alle Nachrichten ausgelöst, die über die registrierten Topics verschickt werden. Im Beispiel ist das nur ein Topic `m40/aidc/products`. Innerhalb der Event Methode kann man erkennen, dass man die Zeichenkette der Nachricht erst in ein JavaScript Objekt umwandeln muss, und dann direkt das `vue` Objekt aktualisieren kann.
