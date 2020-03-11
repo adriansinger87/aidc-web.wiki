@@ -52,6 +52,11 @@ Jetzt kann man im HTML Baum auf alle Objekte zugreifen, die in dem `vue` Objekt 
 
 ## MQTT starten
 
+Damit man beim Start der Seite auch eine Verbindung zum MQTT Broker herstellen kann, muss die nachfolgende Funktion in die `main.js` eingefügt werden. Ihr Ablauf besteht aus drei Teilen:
+* Client erzeugen - dabei die Zugangsdaten und die Client-ID übergeben
+* Events anbinden, wenn die Verbindung verloren wurde oder Nachrichten empfangen wurden
+* Die Verbindung herstellen und die Rückmeldung verarbeiten.
+
 ```js
 function startMqtt() {
     // create client instance
