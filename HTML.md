@@ -9,7 +9,8 @@ Wie du siehst, ist die `index.html` nicht leer. Es sind bereits einige Bausteine
 
 ## Das Head-Element
 
-**Das `head` Element** soll als wichtige Informationen noch einen `title` und verschiedene `link` Elemente besitzen, damit die Webseite einen richtigen Namen hat und ein modernes Design nutzen kann.
+Das `head` Element soll als wichtige Informationen noch einen `title` und verschiedene `link` Elemente besitzen, damit die Webseite einen richtigen Namen hat und ein modernes Design nutzen kann.
+
 ```html
   <title>AIDC-Web</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
@@ -22,5 +23,25 @@ Die drei Stylesheets legen fest, wie die Elemente der Seite dargestellt werden s
 
 ## Der Body
 
-Alles was im Browser zu sehen ist, wird innerhalb des `body` Elements platziert.
+Alles was im Browser zu sehen ist, wird innerhalb des `body` Elements platziert. Als Inhalt steht bereits eine Navigations- und eine Fußleiste vorgefertigt bereit. Wer die nicht mag, kann die Elemente `nav` und `footer` einfach löschen.
+
+Zwischen den beiden Leisten soll nun ein dynamisch generierter Inhalt oder einfach eine Tabelle dargestellt werden. Eine Tabelle hat folgende Grundstruktur, um Tabellenkopf, Zeilen und Spalten zu erzeugen.
+```html
+   <table>
+     <thead>
+       <tr>
+         <th>Spalte eins</th>
+         <th>Spalte zwei</th>
+         <th>Spalte drei</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr>
+         <td>Lorem ipsum</td>
+         <td>dolor sit</td>
+         <td>amet</td>
+       </tr>
+     </tbody>
+   </table>
+```
 
