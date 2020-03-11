@@ -6,6 +6,7 @@
   * [Arbeitsumgebung](#2-arbeitsumgebung)
 * [Datenübertragung per MQTT](wiki/MQTT)
 * [HTML bearbeiten](wiki/HTML)
+* [Programmlogik in JavaScript](wiki/JS)
 
 ## Einführung
 
