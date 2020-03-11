@@ -1,8 +1,8 @@
 # Programmlogik in JavaScript
 
-*[Aufbau](#aufbau)
-*[Binding zwischen JS und HTML mit Vue](#binding-zwischen-js-und-html-mit-vue)
-*[MQTT starten](#mqtt-starten)
+* [Aufbau](#aufbau)
+* [Binding zwischen JS und HTML mit Vue](#binding-zwischen-js-und-html-mit-vue)
+* [MQTT starten](#mqtt-starten)
 
 Prinzipiell kann die Programmlogik mit oder ohne Hilfsmittel, wie `jquery` oder `vue.js` entwickelt werden. Diese Bibliotheken - und viele ähnlich gelagerte Vertreter - machen das Programmieren nicht nur schneller, sondern bringen ganz neue Möglichkeiten, wie ein dynamisches Seitenverhalten, mit ein.
 
