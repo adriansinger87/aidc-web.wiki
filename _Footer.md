@@ -1,1 +1,1 @@
-Have a nice day! - Adrian
+[◀️  Home](wiki)
