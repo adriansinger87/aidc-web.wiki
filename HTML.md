@@ -47,7 +47,7 @@ Zwischen den beiden Leisten soll nun ein dynamisch generierter Inhalt oder einfa
 
 Damit nun die Daten, die per [Mqtt empfangen](MQTT) werden, auch in der Tabelle darstellt werden können, muss die Tabelle auf die bekannten Eigenschaften der Datenobjekte angepasst werden. 
 
-## JavaScripte einbinden
+## JavaScript einbinden
 
 Ganz am Ende des `body` Elements folgen die verwendeten JavaScript Dateien. Die ersten fünf stammen aus externen Quellen und haben folgende Aufgaben
 * `jquery` - vereinfacht die Suche und Bearbeitung von Elementen im HTML-Baum.
