@@ -69,8 +69,5 @@ Die letzten beiden Scripte, sind die lokalen Dateien, mit denen wir die [eigene 
   <script src="assets/js/lib.js"></script>
   <script src="assets/js/main.js"></script>
 ```
-
-Jetzt kann es mit der Bearbeitung des [JavaScript](wiki/JS) weitergehen.
-
 ---
-[◀️  Home](wiki)
+Jetzt kann es mit der Bearbeitung des [JavaScript](JS) weitergehen.
