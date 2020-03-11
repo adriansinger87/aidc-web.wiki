@@ -1,11 +1,10 @@
 # Willkommen zum Tutorial des AIDC-Web Projekts
 
-Inhalt
 * [Einführung](#einführung)
-* [Tutorial](#tutorial)
+* [Vorbereitungen](#vorbereitungen)
   * [Download](#1-download)
   * [Arbeitsumgebung](#2-arbeitsumgebung)
-  * [HTML bearbeiten](wiki/HTML)
+* [HTML bearbeiten](wiki/HTML)
 
 ## Einführung
 
@@ -14,7 +13,7 @@ visualisiert.
 
 Das nachfolgende Tutorial soll in einfachen Schritten die Erstellung der Demo-Software zeigen.
 
-## Tutorial
+## Vorbereitungen
 
 ### 1. Download
 Lade dir das Projekt auf deinen Arbeitsrechner. Du kannst
