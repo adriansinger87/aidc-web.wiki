@@ -57,6 +57,8 @@ Damit man beim Start der Seite auch eine Verbindung zum MQTT Broker herstellen k
 * Events anbinden, wenn die Verbindung verloren wurde oder Nachrichten empfangen wurden
 * Die Verbindung herstellen und die Rückmeldung verarbeiten.
 
+Das Event `onMessageArrived` wird für alle Nachrichten ausgelöst, die über die registrierten Topics verschickt werden. Im Beispiel ist das nur ein Topic `m40/aidc/products`. Innerhalb der Event Methode kann man erkennen, dass man die Zeichenkette der Nachricht erst in ein JavaScript Objekt umwandeln muss und dann direkt das `vue` Objekt aktualisieren kann.
+
 ```js
 function startMqtt() {
     // create client instance
@@ -85,5 +87,3 @@ function startMqtt() {
     });
 }
 ```
-
-Das Event `onMessageArrived` wird für alle Nachrichten ausgelöst, die über die registrierten Topics verschickt werden. Im Beispiel ist das nur ein Topic `m40/aidc/products`. Innerhalb der Event Methode kann man erkennen, dass man die Zeichenkette der Nachricht erst in ein JavaScript Objekt umwandeln muss, und dann direkt das `vue` Objekt aktualisieren kann.
