@@ -1,9 +1,10 @@
 # Willkommen zum Tutorial des AIDC-Web Projekts
 
 Inhalt
-* [Einführung](#Einführung)
-* [Tutorial](#Tutorial)
+* [Einführung](#einführung)
+* [Tutorial](#tutorial)
   * [Download](#1-download)
+  * [Arbeitsumgebung](#2-arbeitsumgebung)
 
 ## Einführung
 
@@ -19,7 +20,7 @@ Lade dir das Projekt auf deinen Arbeitsrechner. Du kannst
 *  den Befehl `git clone` verwenden, wenn du [git](https://git-scm.com/) installiert hast oder
 *  du lädst das Repository einfach **[hier](https://github.com/adriansinger87/aidc-web/archive/master.zip)** herunter und entpackst es auf deinem Rechner.  
 
-### 2. Arbeitsumgebung einrichten
+### 2. Arbeitsumgebung
 
 Du brauchst einen Texteditor, um die Dateien in dem Projekt bearbeiten zu können. Ich empfehle [Visual Studio Code](https://code.visualstudio.com/), denn der Editor ist kostenfrei, schnell, übersichtlich und man ist dank zahlloser Erweiterungen für alle zukünftigen Programmieraufgaben bestens ausgerüstet. - Für AIDC-Web ist das allerdings kein Muss. Die weiteren Bilder stammen jedoch aus VSCode.
 
