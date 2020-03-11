@@ -4,6 +4,7 @@
 * [Vorbereitungen](#vorbereitungen)
   * [Download](#1-download)
   * [Arbeitsumgebung](#2-arbeitsumgebung)
+* [MQTT verstehen](wiki/MQTT)
 * [HTML bearbeiten](wiki/HTML)
 
 ## Einführung
