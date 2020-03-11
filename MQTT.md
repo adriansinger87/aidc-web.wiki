@@ -9,3 +9,28 @@ Wir kommunizieren über einen öffentlichen Broker von [HiveMQ](https://www.hive
 * eine Client-ID, die individuell festgelegt werden kann.
 
 ## Das Datenformat
+
+Verschickt wird im Beispiel ein JSON-Format, also `JavaScript Object Notation`. Diese Form der zur Repräsentation von Daten ist weit verbreitet, kompakt und lesbar. 
+
+```json
+[
+  {
+    "Epc": "0072 1900 0000 0000 0000 0C48",
+    "Name": "Name 1",
+    "Signal": "-35",
+    "Timestamp": 1583955543590
+  },
+  {
+    "Epc": "0072 0850 0000 0000 G5KI",
+    "Name": "Name 2",
+    "Signal": "-48",
+    "Timestamp": 1583957543406
+  }
+]
+```
+
+Es wird im Beispiel eine Liste von Objekten übertragen, wobei jedes vier Eigenschaften hat.
+* Einen elektronischen Produktcode `Epc`,
+* eine `Name` Eigenschaft,
+* einen `Signal` Wert und
+* einen Zeitstempel namens `Timestamp`, der als  [Unix Zeit in Millisekunden](https://currentmillis.com/) angegeben ist.
