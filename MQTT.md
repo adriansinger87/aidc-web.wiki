@@ -37,3 +37,6 @@ Es wird im Beispiel eine Liste von Objekten übertragen, wobei jedes vier Eigens
 * eine `Name` Eigenschaft,
 * einen `Signal` Wert und
 * einen Zeitstempel namens `Timestamp`, der als  [Unix Zeit in Millisekunden](https://currentmillis.com/) angegeben ist.
+
+--- 
+[◀️  Home](wiki)
