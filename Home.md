@@ -4,17 +4,12 @@
 * [Vorbereitungen](#vorbereitungen)
   * [Download](#1-download)
   * [Arbeitsumgebung](#2-arbeitsumgebung)
+  * [Tutorial](#3-tutorial)
 
 ## Einführung
 
 AIDC steht für `Automatic Identification and Data Capture`. Das Projekt sammelt Daten über das Mqtt-Protokoll und stellt die empfangenen Werte in Tabellenform dar. Mittels moderner Web-Technologien werden die Datenstrukturen verarbeitet und 
 visualisiert.
-
-Das nachfolgende Tutorial soll in wenigen Schritten die Erstellung der Demo-Software zeigen. **Aber Achtung** nicht alle Schritte werden vollständig vorgegeben.
-
-* [Datenübertragung per MQTT](wiki/MQTT)
-* [HTML bearbeiten](wiki/HTML)
-* [Programmlogik in JavaScript](wiki/JS)
 
 ## Vorbereitungen
 
@@ -40,3 +35,11 @@ Alle Dateien werden hier in aller Kürze erläutert:
 * `README.md` - eine Liesmich Datei, die auf GitHub dargestellt wird.
 * `LICENSE` - Die Open Source Lizenz des Projekts (MIT)
 * `.gitignore` - Eine Datei zur Angabe von Ordnern oder Dateien, die nicht versioniert werden sollen.
+
+## 3. Tutorial
+
+Das nachfolgende Tutorial soll in wenigen Schritten die Erstellung der Demo-Software zeigen. **Aber Achtung** nicht alle Schritte werden vollständig vorgegeben.
+
+* [Datenübertragung per MQTT](wiki/MQTT)
+* [HTML bearbeiten](wiki/HTML)
+* [Programmlogik in JavaScript](wiki/JS)
