@@ -38,8 +38,8 @@ Alle Dateien werden hier in aller Kürze erläutert:
 
 ## 3. Tutorial starten
 
-Das nachfolgende Tutorial soll in wenigen Schritten die Erstellung der Demo-Software zeigen. **Aber Achtung** nicht alle Schritte werden vollständig vorgegeben.
+Das nachfolgende Tutorial soll in wenigen Schritten die Erstellung der Demo-Software zeigen. **Aber Achtung** nicht alle Schritte werden vollständig vorgegeben. 😉 
 
-* [Datenübertragung per MQTT](wiki/MQTT)
-* [HTML bearbeiten](wiki/HTML)
-* [Programmlogik in JavaScript](wiki/JS)
+1. [Datenübertragung per MQTT](wiki/MQTT)
+2. [HTML bearbeiten](wiki/HTML)
+3. [Programmlogik in JavaScript](wiki/JS)
